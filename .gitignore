@@ -1,0 +1,12 @@
+# 忽略
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 產出與暫存
+output/
+*.log
+~$*
